@@ -10,8 +10,8 @@ This repository contains the machine learning code behind ANEMIA-AI and a local 
 
 | Folder | Contents |
 |---|---|
-| [`Ml Code`](ML Code/) | All the machine learning code used in the project |
-| [`Streamlit interface`](Streamlit%20interface/) | The code, model and files needed to run the ANEMIA-AI web application |
+| [`ML Code`](ML%20Code/) | All the machine learning code used in the project |
+| [`Streamlit Interface`](Streamlit%20Interface/) | The code, model and files needed to run the ANEMIA-AI web application |
 
 ## Running the web application
 
@@ -20,8 +20,3 @@ To run the web application please follow the instructions in the README.md file 
 ## Disclaimer
 
 ANEMIA-AI predictions are for informational support only and do not replace clinical assessment.
-
-
-
-
-
