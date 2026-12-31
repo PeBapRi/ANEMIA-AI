@@ -1,15 +1,15 @@
 # ANEMIA-AI
 
-Aplicação local de apoio à classificação de anemia. Esta pasta contém os ficheiros necessários para executar a aplicação:
+A local application that supports anemia classification. This folder contains the files needed to run it:
 
-- `anemia_app.py`: aplicação Streamlit;
-- `DeTree_27.pkl`: modelo de classificação;
-- `imagem (7).png`: logótipo;
-- `requirements.txt`: dependências Python.
+- `anemia_app.py`: Streamlit application
+- `DeTree_4.pkl`: classification model
+- `imagem (7).png`: logo
+- `requirements.txt`: Python dependencies
 
-## Executar
+## Running the application
 
-Na raiz do projeto:
+From the project root:
 
 ```bash
 python -m venv .venv
@@ -18,25 +18,30 @@ pip install -r anemia_ai/requirements.txt
 streamlit run anemia_ai/anemia_app.py
 ```
 
-No Windows PowerShell, ative o ambiente com:
+On Windows PowerShell, activate the environment with:
 
 ```powershell
 .venv\Scripts\Activate.ps1
 ```
 
-A aplicação abre no endereço apresentado pelo Streamlit, normalmente `http://localhost:8501`.
+The application opens at the address shown by Streamlit, usually `http://localhost:8501`.
 
-## Relatório Gemini (opcional)
+## Report (optional)
 
-A classificação local e a apresentação das importâncias das variáveis não requerem uma chave API. Para ativar a geração de relatório com Gemini, configure `GEMINI_API_KEY` no ambiente ou copie `.streamlit/secrets.toml.example` para `.streamlit/secrets.toml` dentro desta pasta e preencha a chave:
+Local classification and feature importances do not require an API key. To enable report generation, either set the key as an environment variable, or copy `.streamlit/secrets.toml.example` to `.streamlit/secrets.toml` inside this folder and fill it in:
 
 ```toml
-GEMINI_API_KEY = "a-sua-chave"
-GEMINI_MODEL = "gemini-2.0-flash"
+GEMINI_API_KEY = "your-key"
 ```
 
-Os dados clínicos só são enviados ao Gemini após consentimento na interface. O número do processo não é enviado. Não inclua identificadores de pacientes se não estiver autorizado a fazê-lo.
+The environment variable is also named `GEMINI_API_KEY`.
 
-## Modelo e interpretação
+Clinical data is sent to the external AI service only after you give consent in the interface. The case number is not sent. Do not include patient identifiers unless you are authorized to do so.
 
-O modelo espera 11 entradas e devolve 7 saídas. A interface mostra apenas targets positivos e só mostra outras causas se Anemia também for positiva. As importâncias das variáveis são globais ao modelo: não demonstram causa-efeito, não indicam a direção do efeito nem recomendam intervenções. A previsão é apoio informativo e não substitui avaliação clínica.
+## Model and interpretation
+
+The model expects 11 inputs and returns 7 outputs. The interface shows only positive targets, and shows other causes only if Anemia is also positive.
+
+Feature importances are global to the model. They do not demonstrate cause and effect, do not indicate the direction of an effect, and do not recommend interventions.
+
+The prediction is for informational support only and does not replace clinical assessment.
