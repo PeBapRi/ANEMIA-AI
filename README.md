@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Streamlit%20interface/imagem%20%287%29.png" alt="ANEMIA-AI logo" width="250">
+  <img src="Anemia-AI/Streamlit Interface/Anemia-AI Logo.png" alt="ANEMIA-AI logo" width="250">
 </p>
 
 ## ANEMIA-AI Machine Learning Code and Local Web application
